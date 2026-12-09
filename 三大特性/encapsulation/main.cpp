@@ -2,14 +2,16 @@
 
 class Person {
 private:
+    // 私有属性：外部无法直接访问
     std::string name;
     int age;
 
 public:
-    // 构造函数
+    // 构造函数，用于初始化Person对象的name和age属性
     Person(std::string n, int a) : name(n), age(a) {}
 
-    // 公共接口
+    // 公共接口 
+    // getName和getAge函数用于获取私有属性的值
     std::string getName() const {
         return name;
     }
@@ -17,7 +19,7 @@ public:
     int getAge() const {
         return age;
     }
-
+    // setName函数用于修改私有属性的值
     void setName(std::string n) {
         name = n;
     }
@@ -39,12 +41,25 @@ int main() {
     // 通过公共接口修改属性
     person.setName("Bob");
     std::cout << "Updated Name: " << person.getName() << std::endl;
-
-    // 封装的好处
-    // 1. 隐藏实现细节
-    // 2. 提高代码安全性
-    // 3. 提高代码可扩展性
     
     return 0;
-
 }
+
+/*
+进阶小代码：const 成员函数演示
+class Student {
+private:
+    int id = 1001;
+public:
+    // const 成员函数，不修改成员
+    void print() const {
+        cout << id << endl;
+    }
+};
+
+int main() {
+    const Student s;
+    s.print();
+    return 0;
+}
+*/

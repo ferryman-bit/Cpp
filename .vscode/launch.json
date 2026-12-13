@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "d:/C++/三大特性/encapsulation",
-      "program": "d:/C++/三大特性/encapsulation/build/Debug/outDebug",
+      "cwd": "d:/Cpp/2.深拷贝与浅拷贝/Shallow_Copy",
+      "program": "d:/Cpp/2.深拷贝与浅拷贝/Shallow_Copy/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
